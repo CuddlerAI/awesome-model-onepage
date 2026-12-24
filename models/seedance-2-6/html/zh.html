@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seedance 2.6 · 三十秒，一镜到底</title>
+<meta name="description" content="一个信使，一个发光的包裹，一条文字 prompt。这 30 秒是 Seedance 2.6 连同声音一次生成的，没有剪辑，也没有拼接。">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #000;
+  --card: #141414;
+  --line: #2a2a2a;
+  --text: #f5f5f5;
+  --quiet: #a1a1a1;
+  --gold: #f3d200;
+  --on-gold: #1a1400;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.75 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+h1, h2, p, ol, ul, dl, dd, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+img, video { display: block; width: 100%; }
+button, select { font: inherit; color: inherit; }
+button { padding: 0; border: 0; background: none; text-align: start; cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+[id] { scroll-margin-top: 80px; }
+:lang(ko) { word-break: keep-all; }
+.wrap { max-width: 1152px; margin-inline: auto; padding-inline: 24px; }
+.quiet { color: var(--quiet); }
+.small { font-size: 14px; line-height: 1.7; }
+.measure { max-width: 62ch; }
+.parcel { display: inline-block; flex: none; width: 12px; height: 12px; border-radius: 3px; background: var(--gold); box-shadow: 0 0 14px 2px rgb(243 210 0 / .5); }
+
+/* Bar */
+.bar { position: sticky; top: 0; z-index: 3; border-block-end: 1px solid var(--line); background: rgb(10 10 10 / .85); -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); }
+.bar .wrap { display: flex; align-items: center; gap: 12px; padding-block: 10px; }
+.bar .name { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.bar nav { display: flex; flex: 1; justify-content: center; gap: 20px; min-width: 0; }
+.bar nav a { color: var(--quiet); font-size: 13px; text-decoration: none; white-space: nowrap; }
+.bar nav a:hover { color: var(--text); }
+.bar select { min-height: 36px; margin-inline-start: auto; padding-inline: 14px 10px; border: 1px solid var(--line); border-radius: 99px; background: var(--bg); font-size: 13px; }
+
+/* Words */
+.eyebrow { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow.quiet { color: var(--quiet); }
+.eyebrow:lang(zh), .eyebrow:lang(ja), .eyebrow:lang(ko) { text-transform: none; }
+.eyebrow:lang(ar), .eyebrow:lang(hi) { font-size: 14px; letter-spacing: 0; text-transform: none; }
+h1 { margin-top: 12px; font-size: 48px; line-height: 1.1; }
+h1 span { display: block; color: var(--gold); text-wrap: balance; }
+h2 { margin-top: 8px; font-size: 28px; line-height: 1.3; text-wrap: balance; }
+h2 + p { margin-top: 12px; max-width: 62ch; color: var(--quiet); }
+.links a { text-underline-offset: 4px; text-decoration-color: var(--gold); font-weight: 500; }
+.links a:hover { color: var(--gold); }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.pill { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 24px; border: 1px solid var(--line); border-radius: 99px; font-size: 15px; font-weight: 600; text-decoration: none; }
+.pill:hover { border-color: var(--text); }
+.pill.main { border: 0; background: linear-gradient(135deg, #ffe66b, #f3d200 52%, #f0a500); color: var(--on-gold); }
+.pill.low { min-height: 36px; margin-top: 12px; padding-inline: 16px; font-size: 14px; font-weight: 500; }
+
+/* Layout */
+.hero { display: grid; grid-template-columns: 3fr 2fr; gap: 20px 40px; align-items: end; padding-block: 48px 36px; }
+section { margin-top: 128px; }
+.board { margin-top: 28px; }
+.two { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; align-items: start; }
+.two.words-first { grid-template-columns: 2fr 3fr; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 32px; margin-top: 40px; padding-block: 24px; border-block: 1px solid var(--line); }
+.facts dt { color: var(--quiet); font-size: 13px; }
+.facts dd { margin-top: 4px; font-weight: 600; line-height: 1.5; }
+
+/* Clips */
+.clip { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.clip video { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+.clip.wide { aspect-ratio: 2 / 1; }
+.clip.wide video { object-position: top; }
+.clip .controls { position: absolute; bottom: 12px; inset-inline-end: 12px; display: flex; gap: 8px; }
+.clip .controls button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid rgb(255 255 255 / .1); border-radius: 50%; background: rgb(0 0 0 / .45); }
+.clip svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.clip button[data-on="false"] .on, .clip button[data-on="true"] .off { display: none; }
+
+/* Steps that follow a clip: the one on screen is lit */
+[data-at] { color: var(--quiet); }
+[data-at][aria-current], [data-at]:hover { color: var(--text); }
+
+/* The route under the opening take. It runs left to right in every language, like the player's own time. */
+.rail { position: relative; height: 24px; margin-top: 20px; --at: 0; }
+.rail::before, .rail::after { content: ""; position: absolute; inset: 11px 0 auto; height: 2px; background: var(--line); }
+.rail::after { background: var(--gold); transform: scaleX(var(--at)); transform-origin: left; }
+.rail input { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.rail i { position: absolute; top: 8px; z-index: 1; width: 8px; height: 8px; margin-left: -4px; border: 1px solid var(--quiet); border-radius: 50%; background: var(--bg); }
+.rail .parcel { position: absolute; top: 4px; left: calc(var(--at) * 100%); z-index: 1; width: 16px; height: 16px; margin-left: -8px; }
+.rail input:focus-visible ~ .parcel { outline: 2px solid var(--text); outline-offset: 4px; }
+.stops { display: flex; margin-top: 12px; }
+.stops li { flex: var(--seconds) 1 0; min-width: 0; padding-right: 16px; }
+.stops button { text-align: left; }
+.stops time { display: block; font-size: 12px; line-height: 1.4; }
+.stops b { display: block; font-size: 14px; line-height: 1.5; }
+.stops span { display: block; font-size: 13px; line-height: 1.5; }
+
+/* Directions */
+.directions { display: grid; gap: 20px; }
+.directions button { display: grid; grid-template-columns: 20px 1fr; gap: 12px; }
+.directions .box { position: relative; width: 16px; height: 16px; margin-top: 6px; overflow: hidden; border: 1px solid rgb(243 210 0 / .7); border-radius: 4px; }
+.directions .box::after { content: ""; position: absolute; inset: 0; background: var(--gold); transform: scaleY(var(--done, 0)); transform-origin: bottom; }
+.directions [lang="en"] { display: block; }
+.directions small { display: block; margin-top: 4px; font-size: 14px; line-height: 1.7; }
+
+/* Stills */
+.stills { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 16px; }
+.stills button { width: 100%; font-size: 14px; line-height: 1.45; }
+.stills img { aspect-ratio: 16 / 9; margin-bottom: 8px; border-radius: 8px; object-fit: cover; opacity: .6; }
+.stills [aria-current] img { opacity: 1; box-shadow: 0 0 0 2px var(--gold); }
+.pictures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.pictures button { width: 100%; }
+.pictures img { aspect-ratio: 1; border-radius: 8px; object-fit: cover; opacity: .7; }
+.pictures [aria-pressed="true"] img { opacity: 1; box-shadow: 0 0 0 2px var(--gold); }
+.number { margin-inline-end: 8px; color: var(--gold); }
+.room { display: flex; flex-wrap: wrap; gap: 16px 40px; margin-top: 12px; font-size: 14px; }
+.room dd { display: flex; flex-wrap: wrap; gap: 6px; max-width: 280px; margin-top: 8px; }
+.room i { width: 12px; height: 12px; border: 1px solid rgb(161 161 161 / .5); border-radius: 3px; }
+.room i.used { border-color: var(--gold); background: var(--gold); }
+
+/* Spoken lines */
+.lines { display: grid; gap: 32px; align-self: center; }
+.lines li { padding-inline-start: 20px; border-inline-start: 2px solid var(--line); color: inherit; }
+.lines li[aria-current] { border-color: var(--gold); }
+.lines .said { margin-top: 4px; font-size: 20px; font-weight: 600; line-height: 1.6; }
+.spoken { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 12px; }
+.spoken .heard { display: flex; align-items: center; gap: 8px; color: var(--gold); font-weight: 600; }
+.spoken .parcel { width: 8px; height: 8px; }
+
+/* Sizes */
+.frames { position: relative; aspect-ratio: 16 / 9; }
+.frames div { position: absolute; bottom: 0; left: 0; border: 1px solid var(--gold); border-radius: 6px; background: rgb(243 210 0 / .1); }
+.frames .api { border: 1px dashed rgb(161 161 161 / .6); background: none; }
+.frames span { position: absolute; top: 6px; right: 8px; font-size: 13px; font-weight: 600; line-height: 1.3; text-align: right; }
+.frames small { display: block; color: var(--quiet); font-size: 11px; font-weight: 400; }
+.scroll { overflow-x: auto; }
+table { width: 100%; min-width: 544px; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 14px 20px 14px 0; border-block-end: 1px solid var(--line); text-align: start; vertical-align: top; }
+[dir="rtl"] th, [dir="rtl"] td { padding: 14px 0 14px 20px; }
+thead th { color: var(--quiet); font-size: 13px; font-weight: 500; }
+
+/* Prompt */
+.prompt { border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.prompt li { display: grid; grid-template-columns: 224px 1fr; gap: 8px 32px; padding: 24px; border-block-end: 1px solid var(--line); }
+.prompt .pill { margin: 20px 24px; }
+.rows li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 32px; padding-block: 16px; border-block-end: 1px solid var(--line); }
+.rows li:first-child { border-block-start: 1px solid var(--line); }
+footer { margin-top: 32px; padding-block-end: 96px; display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; }
+
+@media (max-width: 1279px) { .bar nav { display: none; } }
+@media (max-width: 1023px) {
+  .hero, .two, .two.words-first { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .words-first .lines { order: 1; }
+  .facts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  h1 { font-size: 32px; }
+  h2 { font-size: 24px; }
+  .wrap { padding-inline: 16px; }
+  section { margin-top: 96px; }
+  .stops li:not(:has([aria-current])) { display: none; }
+  .stops b, .stops time { display: inline; font-size: 14px; }
+  .prompt li { grid-template-columns: minmax(0, 1fr); padding: 20px; }
+  .clip.wide { aspect-ratio: 16 / 9; }
+  .frames small { display: none; }
+}
+@media (max-width: 639px) {
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .stills { grid-template-columns: minmax(0, 1fr); }
+  .stills button { display: grid; grid-template-columns: 120px 1fr; align-items: center; gap: 12px; }
+  .stills img { margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<a class="name" href="#top"><i class="parcel" aria-hidden="true"></i>Seedance 2.6</a>
+<nav aria-label="章节">
+<a href="#direction">听懂调度</a>
+<a href="#motion">动作</a>
+<a href="#acting">表演和声音</a>
+<a href="#references">参考素材</a>
+<a href="#size">分辨率和价格</a>
+<a href="#prompt">Prompt</a>
+</nav>
+<select id="language" aria-label="语言" autocomplete="off">
+<option value="en">English</option>
+<option value="zh" selected>简体中文</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="es">Español</option>
+<option value="fr">Français</option>
+<option value="de">Deutsch</option>
+<option value="pt">Português</option>
+<option value="ar">العربية</option>
+<option value="ru">Русский</option>
+<option value="hi">हिन्दी</option>
+</select>
+</div></div>
+<main id="top" class="wrap">
+<header class="hero">
+<div>
+<p class="eyebrow quiet">字节跳动的视频模型</p>
+<h1>Seedance 2.6<span>三十秒，一镜到底</span></h1>
+</div>
+<div>
+<p class="quiet">一个信使，一个发光的包裹，一条文字 prompt。这 30 秒是 Seedance 2.6 连同声音一次生成的，没有剪辑，也没有拼接。</p>
+<p class="actions"><a class="pill main" href="https://cuddler.ai/studio/prompt/new?modelId=seedance-2.6">在 Studio 打开</a><a class="pill" href="https://platform.cuddler.ai/docs/videos">用 API 调用</a></p>
+</div>
+</header>
+
+<div class="clip" data-clip="take">
+  <video src="https://cuddler.ai/brand/blog/seedance26-thirty-second-take-1b48123b55.mp4" poster="../media/take.webp" aria-label="一段 30 秒的长镜头：信使从车库坡道骑出，穿过夜市，一直到灯塔下" muted loop playsinline preload="none"></video>
+  <div class="controls">
+    <button type="button" data-do="sound" data-on="false" data-label-on="关闭声音" data-label-off="打开声音" aria-label="打开声音">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+    </button>
+    <button type="button" data-do="play" data-on="false" data-label-on="暂停" data-label-off="播放" aria-label="播放">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+<div class="rail" dir="ltr">
+<input type="range" min="0" max="30" step="0.1" value="0" data-rail="take" aria-label="30 秒长镜头的播放位置">
+<i style="left: 0.00%"></i>
+<i style="left: 13.33%"></i>
+<i style="left: 26.67%"></i>
+<i style="left: 43.33%"></i>
+<i style="left: 66.67%"></i>
+<i style="left: 83.33%"></i>
+<span class="parcel" aria-hidden="true"></span>
+</div>
+<ol class="stops" dir="ltr">
+<li style="--seconds: 4"><button type="button" data-of="take" data-at="0" data-seek="0" aria-current="step"><time>0:00</time> <b dir="auto">车库坡道</b> <span dir="auto">正对骑手，一路后退</span></button></li>
+<li style="--seconds: 4"><button type="button" data-of="take" data-at="4" data-seek="4"><time>0:04</time> <b dir="auto">夜市</b> <span dir="auto">退着穿过摊位</span></button></li>
+<li style="--seconds: 5"><button type="button" data-of="take" data-at="8" data-seek="8"><time>0:08</time> <b dir="auto">还在夜市</b> <span dir="auto">拉远，车灯露出来</span></button></li>
+<li style="--seconds: 7"><button type="button" data-of="take" data-at="13" data-seek="13"><time>0:13</time> <b dir="auto">海堤</b> <span dir="auto">让骑手先过，绕到身后</span></button></li>
+<li style="--seconds: 5"><button type="button" data-of="take" data-at="20" data-seek="20"><time>0:20</time> <b dir="auto">灯塔</b> <span dir="auto">车停下，镜头滑到侧面</span></button></li>
+<li style="--seconds: 5"><button type="button" data-of="take" data-at="25" data-seek="25"><time>0:25</time> <b dir="auto">整条来路</b> <span dir="auto">包裹举起，镜头退远</span></button></li>
+</ol>
+<dl class="facts">
+<div><dt>单条时长</dt><dd>4 到 30 秒</dd></div>
+<div><dt>分辨率</dt><dd>720p、1080p，API 另有 4K</dd></div>
+<div><dt>参考素材</dt><dd>30 张图、10 段视频、10 条音频</dd></div>
+<div><dt>声音</dt><dd>和画面一次生成</dd></div>
+</dl>
+
+<section id="direction" aria-labelledby="direction-title">
+<p class="eyebrow">听懂调度</p>
+<h2 id="direction-title">三句调度，按顺序走完</h2>
+<p>每句话只给镜头一个任务。画面走到哪一步，前面的方块就亮到哪一步。点一句话可以跳过去。</p>
+<div class="board">
+<div class="two">
+<div class="clip" data-clip="tunnel">
+  <video src="https://cuddler.ai/brand/model-showcase/seedance26-tunnel-bridge-5b567d9e5b.mp4" poster="../media/tunnel.webp" aria-label="骑摩托的信使冲出隧道，上了跨海大桥" muted loop playsinline preload="none"></video>
+  <div class="controls">
+    <button type="button" data-do="play" data-on="false" data-label-on="暂停" data-label-off="播放" aria-label="播放">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+<ol class="directions">
+<li><button type="button" data-of="tunnel" data-at="0" data-until="2" data-seek="0"><i class="box" aria-hidden="true"></i><span><span lang="en" dir="ltr">Chase low behind the rear wheel through a long tunnel, close enough to see water lift off the tyre while the ceiling lights streak past.</span><small>贴着后轮低低地追，穿过长隧道，近到能看见轮胎带起的水，顶灯一道道划过。</small></span></button></li>
+<li><button type="button" data-of="tunnel" data-at="2" data-until="4.3" data-seek="2"><i class="box" aria-hidden="true"></i><span><span lang="en" dir="ltr">Rise over the rider's shoulder as the tunnel mouth grows, until the road ahead fills the frame.</span><small>隧道口越来越大，镜头升过骑手肩膀，直到前方的路占满画面。</small></span></button></li>
+<li><button type="button" data-of="tunnel" data-at="4.3" data-until="6" data-seek="4.3"><i class="box" aria-hidden="true"></i><span><span lang="en" dir="ltr">Open onto the sea: the walls fall away, the bridge cables fan out, gulls scatter from the rail and a golden haze lies on the water at sunrise.</span><small>眼前打开是海：墙退开，桥索展开，海鸥从栏杆上散开，日出的金色雾气铺在水面上。</small></span></button></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="motion" aria-labelledby="motion-title">
+<p class="eyebrow">动作</p>
+<h2 id="motion-title">动作有前因后果</h2>
+<p>这条 prompt 没写「动感」这类词，只写每件事为什么发生：带子断了，所以包裹滑落，所以骑手伸手去够。</p>
+<div class="board">
+<div class="clip wide" data-clip="jump">
+  <video src="https://cuddler.ai/brand/model-showcase/seedance26-roof-jump-3f13f10402.mp4" poster="../media/jump.webp" aria-label="信使骑车飞越两座湿漉漉的屋顶，半空接住滑落的包裹" muted loop playsinline preload="none"></video>
+  <div class="controls">
+    <button type="button" data-do="play" data-on="false" data-label-on="暂停" data-label-off="播放" aria-label="播放">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+<ol class="stills">
+<li><button type="button" data-of="jump" data-at="1.2" data-seek="1.2"><img src="../media/jump-1.webp" alt="" loading="lazy">轮胎咬住地面，车冲出屋顶边缘</button></li>
+<li><button type="button" data-of="jump" data-at="2.4" data-seek="2.4"><img src="../media/jump-2.webp" alt="" loading="lazy">带子断开，包裹滑落</button></li>
+<li><button type="button" data-of="jump" data-at="2.9" data-seek="2.9"><img src="../media/jump-3.webp" alt="" loading="lazy">一只手扶车，另一只手接住</button></li>
+<li><button type="button" data-of="jump" data-at="4.2" data-seek="4.2"><img src="../media/jump-4.webp" alt="" loading="lazy">两轮落在对面屋顶</button></li>
+<li><button type="button" data-of="jump" data-at="4.5" data-seek="4.5"><img src="../media/jump-5.webp" alt="" loading="lazy">积水从轮下炸开</button></li>
+</ol>
+</div>
+</section>
+
+<section id="acting" aria-labelledby="acting-title">
+<p class="eyebrow">表演和声音</p>
+<h2 id="acting-title">神情先变，话才出口</h2>
+<p>两个人打开两扇门。人是生成的，声音也是：台词、口型、门轴的吱呀声都出自同一次生成。</p>
+<div class="board">
+<div class="two words-first">
+<ol class="lines">
+<li data-of="doors" data-at="0.7" aria-current="step">
+<p class="quiet small">西班牙语</p>
+<p class="said" lang="es"><bdi>¡Por fin! Gracias.</bdi></p>
+<p class="quiet small">「终于到了！谢谢。」</p>
+<p class="small">门缝里先是戒备，目光落到包裹上，笑意才出来。</p>
+<button type="button" class="pill low" data-of="doors" data-seek="0.7" data-sound aria-label="带声音播放: 西班牙语">带声音播放</button>
+</li>
+<li data-of="doors" data-at="4">
+<p class="quiet small">日语</p>
+<p class="said" lang="ja"><bdi>間に合った。ありがとう。</bdi></p>
+<p class="quiet small">「赶上了。谢谢你。」</p>
+<p class="small">看见包裹，先闭了一下眼，松口气，才开口。</p>
+<button type="button" class="pill low" data-of="doors" data-seek="4.4" data-sound aria-label="带声音播放: 日语">带声音播放</button>
+</li>
+</ol>
+<div class="clip" data-clip="doors">
+  <video src="https://cuddler.ai/brand/blog/seedance26-two-doors-5bccd395e2.mp4" poster="../media/doors.webp" aria-label="一位女士和一位男士先后开门，信使递上发光的包裹" muted loop playsinline preload="none"></video>
+  <div class="controls">
+    <button type="button" data-do="sound" data-on="false" data-label-on="关闭声音" data-label-off="打开声音" aria-label="打开声音">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+    </button>
+    <button type="button" data-do="play" data-on="false" data-label-on="暂停" data-label-off="播放" aria-label="播放">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+</div>
+<p class="quiet small" style="margin-top: 32px">字节跳动列出 11 种可说的语言，亮起的两种出自这段片子。</p>
+<ul class="spoken">
+<li>中文</li>
+<li>英语</li>
+<li class="heard"><i class="parcel" aria-hidden="true"></i>西班牙语</li>
+<li>印度尼西亚语</li>
+<li>马来语</li>
+<li>泰语</li>
+<li>阿拉伯语</li>
+<li>葡萄牙语</li>
+<li>越南语</li>
+<li class="heard"><i class="parcel" aria-hidden="true"></i>日语</li>
+<li>韩语</li>
+</ul>
+</div>
+</section>
+
+<section id="references" aria-labelledby="references-title">
+<p class="eyebrow">参考素材</p>
+<h2 id="references-title">十二张图，各管一件事</h2>
+<p>prompt 里每张图只点名一次，写清它管什么。点一张图，看它落在画面的哪里。</p>
+<div class="board">
+<div class="two words-first">
+<div>
+<ol class="pictures">
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.6" data-number="1" data-caption="头盔，正面" aria-label="1. 头盔，正面"><img src="../media/ref-01.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.6" data-number="2" data-caption="头盔，侧面" aria-label="2. 头盔，侧面"><img src="../media/ref-02.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.9" data-number="3" data-caption="夹克" aria-label="3. 夹克"><img src="../media/ref-03.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.9" data-number="4" data-caption="手套" aria-label="4. 手套"><img src="../media/ref-04.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.5" data-number="5" data-caption="摩托车，侧面" aria-label="5. 摩托车，侧面"><img src="../media/ref-05.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.8" data-number="6" data-caption="摩托车，后面" aria-label="6. 摩托车，后面"><img src="../media/ref-06.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="5.4" data-number="7" data-caption="发光的包裹" aria-label="7. 发光的包裹"><img src="../media/ref-07.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="0" data-number="8" data-caption="山" aria-label="8. 山"><img src="../media/ref-08.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="3.9" data-number="9" data-caption="公路和护栏" aria-label="9. 公路和护栏"><img src="../media/ref-09.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="true" data-of="pass" data-seek="1.5" data-number="10" data-caption="弯道上的石屋" aria-label="10. 弯道上的石屋"><img src="../media/ref-10.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="0" data-number="11" data-caption="天空" aria-label="11. 天空"><img src="../media/ref-11.webp" alt="" loading="lazy"></button></li>
+<li><button type="button" aria-pressed="false" data-of="pass" data-seek="4.4" data-number="12" data-caption="只管颜色" aria-label="12. 只管颜色"><img src="../media/ref-12.webp" alt="" loading="lazy"></button></li>
+</ol>
+<p id="picture" aria-live="polite" style="margin-top: 12px"><span class="number">10</span><span>弯道上的石屋</span></p>
+</div>
+<div class="clip" data-clip="pass">
+  <video src="https://cuddler.ai/brand/model-showcase/seedance26-mountain-pass-d8a647c2c6.mp4" poster="../media/pass.webp" aria-label="信使在雪山公路上骑过一座石屋" muted loop playsinline preload="none"></video>
+  <div class="controls">
+    <button type="button" data-do="play" data-on="false" data-label-on="暂停" data-label-off="播放" aria-label="播放">
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+</div>
+<p class="quiet small measure" style="margin-top: 32px">一条片子最多放 30 张图、10 段视频、10 条音频。这条用了亮起的 12 张。</p>
+<dl class="room">
+<div><dt>图片 <span class="quiet">30</span></dt><dd aria-hidden="true"><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="used"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></dd></div>
+<div><dt>视频 <span class="quiet">10</span></dt><dd aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></dd></div>
+<div><dt>音频 <span class="quiet">10</span></dt><dd aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></dd></div>
+</dl>
+</div>
+</section>
+
+<section id="size" aria-labelledby="size-title">
+<p class="eyebrow">分辨率和价格</p>
+<h2 id="size-title">先用 720p 试，定了再出大图</h2>
+<p>下面三个画框按真实比例画。720p 和 1080p 在 Studio、Cuddler MCP 和 Cuddler API 都能用，4K 只在 API。</p>
+<div class="board">
+<div class="two words-first">
+<div class="frames" dir="ltr" aria-hidden="true">
+<div class="api" style="width: 100.00%; height: 100.00%"><span>4K<small>3840 × 2160</small></span></div>
+<div style="width: 50.00%; height: 50.00%"><span>1080p<small>1920 × 1080</small></span></div>
+<div style="width: 33.33%; height: 33.33%"><span>720p<small>1280 × 720</small></span></div>
+</div>
+<div>
+<div class="scroll"><table>
+<thead><tr><th scope="col">画面</th><th scope="col">Studio 套餐</th><th scope="col">Studio 5 秒所需积分</th><th scope="col">API 每秒价格</th></tr></thead>
+<tbody>
+<tr><th scope="row">720p</th><td>Pro 最长 15 秒，Ultra 最长 30 秒</td><td>165</td><td>约 <bdi dir="ltr">$0.379</bdi></td></tr>
+<tr><th scope="row">1080p</th><td>Ultra 最长 30 秒</td><td>405</td><td>约 <bdi dir="ltr">$0.933</bdi></td></tr>
+<tr><th scope="row">4K</th><td>Studio 不提供</td><td>Studio 不提供</td><td>约 <bdi dir="ltr">$1.516</bdi></td></tr>
+</tbody>
+</table></div>
+<p class="quiet small measure links" style="margin-top: 12px">API 价按 16:9、不带参考视频计算。加参考视频，Studio 和 API 都会加价。价格核对于 2026年12月24日，最新价格见「<a href="https://cuddler.ai/models/seedance-2-6">更多片段、套餐和积分</a>」。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="prompt" aria-labelledby="prompt-title">
+<p class="eyebrow">Prompt</p>
+<h2 id="prompt-title">四段，顺序固定</h2>
+<p>这就是上面隧道那条的完整 prompt。顺序照搬，故事换成你的，不要写秒数。</p>
+<div class="board">
+<div class="prompt">
+<ol>
+<li><div><b><span class="number">1</span>画面规格</b><p class="quiet small">时长、画幅、质感，一行写完。</p></div><p lang="en" dir="ltr" data-prompt>6 seconds, 16:9. Photoreal, cinematic, 35mm film look, one continuous shot.</p></li>
+<li><div><b><span class="number">2</span>人和物</b><p class="quiet small">人、衣服、手里的东西。</p></div><p lang="en" dir="ltr" data-prompt>One adult courier: a full-face helmet whose mirrored visor hides the face completely, a mustard-yellow riding jacket, a softly glowing amber parcel strapped to the back, a matte-black motorcycle with no branding.</p></li>
+<li><div><b><span class="number">3</span>发生什么</b><p class="quiet small">一句一个动作，按发生的先后写。</p></div><p lang="en" dir="ltr" data-prompt>Chase low behind the rear wheel through a long tunnel, close enough to see water lift off the tyre while the ceiling lights streak past. Rise over the rider's shoulder as the tunnel mouth grows, until the road ahead fills the frame. Open onto the sea: the walls fall away, the bridge cables fan out, gulls scatter from the rail and a golden haze lies on the water at sunrise.</p></li>
+<li><div><b><span class="number">4</span>声音，再写不要什么</b><p class="quiet small">先写想听到什么，再写不想看到什么。</p></div><p lang="en" dir="ltr" data-prompt>The engine is hard and close inside the tunnel, then lets go into wind, waves and gulls. No music, no text, no subtitles, no logos, no licence plates.</p></li>
+</ol>
+<button type="button" class="pill low" data-copied="已复制">复制 prompt</button>
+</div>
+</div>
+</section>
+
+<section id="choose" aria-labelledby="choose-title">
+<p class="eyebrow">选哪个模型</p>
+<h2 id="choose-title">什么时候该用别的</h2>
+<p>Seedance 2.6 适合出最后留下的那一版。之前的步骤，用下面这些更省。</p>
+<div class="board">
+<ul class="rows links">
+<li><span>先出一条 480p 草稿</span><a href="https://cuddler.ai/models/seedance-2-5-flash">Seedance 2.5 Flash</a></li>
+<li><span>先看 480p 预览，再把同一条出成 1080p</span><a href="https://cuddler.ai/models/seedance-2-5">Seedance 2.5</a></li>
+</ul>
+</div>
+</section>
+
+<section id="end" aria-labelledby="end-title">
+<h2 id="end-title">用你自己的场景试一条</h2>
+<p>在 Studio 用 Seedance 2.6 需要 Pro 或 Ultra。按下生成之前，Studio 会先显示价格。</p>
+<p class="actions"><a class="pill main" href="https://cuddler.ai/studio/prompt/new?modelId=seedance-2.6">在 Studio 打开</a><a class="pill" href="https://platform.cuddler.ai/docs/videos">用 API 调用</a></p>
+</section>
+<footer class="links">
+<a href="https://cuddler.ai/docs/seedance-2-6-guide">看使用指南</a>
+<a href="https://cuddler.ai/blog/seedance-2-6-on-cuddler">看发布文章</a>
+<a href="https://cuddler.ai/models/seedance-2-6">更多片段、套餐和积分</a>
+</footer>
+</main>
+<script type="module">
+// Clips play muted while they are on screen, and the words beside a clip follow it.
+// Markup it reads: [data-clip="id"] around a video; [data-of="id"][data-at="seconds"] on anything that follows it,
+// and data-seek="seconds" on any button that jumps there (data-sound also turns the sound on).
+const clips = new Map();
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+for (const frame of document.querySelectorAll("[data-clip]")) {
+  const id = frame.dataset.clip;
+  const video = frame.querySelector("video");
+  const [playButton, soundButton] = ["play", "sound"].map((name) => frame.querySelector(`[data-do="${name}"]`));
+  const steps = [...document.querySelectorAll(`[data-of="${id}"][data-at]`)];
+  const rail = document.querySelector(`[data-rail="${id}"]`);
+  let stopped = still;
+
+  const label = (button, on) => {
+    if (!button) return;
+    button.dataset.on = on;
+    button.setAttribute("aria-label", on ? button.dataset.labelOn : button.dataset.labelOff);
+  };
+  const follow = (second) => {
+    const current = steps.findLast((step) => second >= Number(step.dataset.at));
+    for (const step of steps) {
+      if (step === current) step.setAttribute("aria-current", "step");
+      else step.removeAttribute("aria-current");
+      if (step.dataset.until) {
+        const share = (second - step.dataset.at) / (step.dataset.until - step.dataset.at);
+        step.style.setProperty("--done", Math.min(1, Math.max(0, share)));
+      }
+    }
+    if (rail) {
+      rail.value = second;
+      rail.parentElement.style.setProperty("--at", Math.min(1, second / rail.max));
+      if (current) rail.setAttribute("aria-valuetext", current.innerText.replace(/\s+/g, " "));
+    }
+  };
+  const tick = () => {
+    follow(video.currentTime);
+    if (!video.paused) requestAnimationFrame(tick);
+  };
+  const play = () => video.play().catch(() => {}); // Refused autoplay leaves the poster and the play button.
+  const sound = (on) => {
+    if (on) for (const other of clips.values()) other.sound(false); // one clip is heard at a time
+    video.muted = !on;
+    label(soundButton, on);
+  };
+  const seek = (second, withSound) => {
+    stopped = false;
+    const go = () => { video.currentTime = second; follow(second); };
+    if (video.readyState >= 1) go();
+    else { video.addEventListener("loadedmetadata", go, { once: true }); video.load(); }
+    if (withSound) sound(true);
+    play();
+  };
+
+  video.addEventListener("play", () => { label(playButton, true); requestAnimationFrame(tick); });
+  video.addEventListener("pause", () => label(playButton, false));
+  playButton.addEventListener("click", () => { stopped = !video.paused; if (video.paused) play(); else video.pause(); });
+  soundButton?.addEventListener("click", () => sound(video.muted));
+  rail?.addEventListener("input", () => seek(Number(rail.value)));
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) video.pause();
+    else if (!stopped) play();
+  }, { threshold: 0.3 }).observe(video);
+  clips.set(id, { seek, sound });
+}
+
+document.addEventListener("click", async (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  if (button.dataset.seek) clips.get(button.dataset.of).seek(Number(button.dataset.seek), "sound" in button.dataset);
+  if (button.dataset.caption) {
+    for (const other of button.closest("ol").querySelectorAll("button")) other.setAttribute("aria-pressed", other === button);
+    const [number, words] = document.getElementById("picture").children;
+    [number.textContent, words.textContent] = [button.dataset.number, button.dataset.caption];
+  }
+  if (button.dataset.copied) {
+    const words = button.textContent;
+    const prompt = [...document.querySelectorAll("[data-prompt]")].map((part) => part.textContent).join("\n\n");
+    try { await navigator.clipboard.writeText(prompt); } catch { return; } // refused: select the prompt by hand
+    button.textContent = button.dataset.copied;
+    setTimeout(() => { button.textContent = words; }, 2000);
+  }
+});
+document.getElementById("language").addEventListener("change", (event) => { location.href = `${event.target.value}.html${location.hash}`; });
+</script>
+</body>
+</html>
