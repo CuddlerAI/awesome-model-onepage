@@ -1,6 +1,6 @@
 # Awesome Model One Page
 
-One page per AI model: what it does, shown on real clips, with the exact prompts, the limits and the prices. Every page comes as HTML and as Markdown.
+One page per AI model: what it does, shown on real clips, pictures and recordings, with the exact prompts, the limits and the prices. Every page comes as HTML and as Markdown.
 
 [简体中文](README.zh-CN.md)
 
@@ -8,40 +8,84 @@ One page per AI model: what it does, shown on real clips, with the exact prompts
 
 ## Pages
 
-### Seedance 2.6
+Every page is in English and Chinese; Seedance 2.6 is in twelve languages.
 
-Video model by ByteDance. A 30-second take with its sound, three camera directions followed in order, two spoken lines, twelve reference pictures and one full prompt.
+### Video
 
-| | HTML | Markdown |
+| Model | In a line | Read |
 | --- | --- | --- |
-| English | [en.html](models/seedance-2-6/html/en.html) | [en.md](models/seedance-2-6/md/en.md) |
-| 简体中文 | [zh.html](models/seedance-2-6/html/zh.html) | [zh.md](models/seedance-2-6/md/zh.md) |
-| 繁體中文 | [zh-Hant.html](models/seedance-2-6/html/zh-Hant.html) | [zh-Hant.md](models/seedance-2-6/md/zh-Hant.md) |
-| 日本語 | [ja.html](models/seedance-2-6/html/ja.html) | [ja.md](models/seedance-2-6/md/ja.md) |
-| 한국어 | [ko.html](models/seedance-2-6/html/ko.html) | [ko.md](models/seedance-2-6/md/ko.md) |
-| Español | [es.html](models/seedance-2-6/html/es.html) | [es.md](models/seedance-2-6/md/es.md) |
-| Français | [fr.html](models/seedance-2-6/html/fr.html) | [fr.md](models/seedance-2-6/md/fr.md) |
-| Deutsch | [de.html](models/seedance-2-6/html/de.html) | [de.md](models/seedance-2-6/md/de.md) |
-| Português | [pt.html](models/seedance-2-6/html/pt.html) | [pt.md](models/seedance-2-6/md/pt.md) |
-| العربية | [ar.html](models/seedance-2-6/html/ar.html) | [ar.md](models/seedance-2-6/md/ar.md) |
-| Русский | [ru.html](models/seedance-2-6/html/ru.html) | [ru.md](models/seedance-2-6/md/ru.md) |
-| हिन्दी | [hi.html](models/seedance-2-6/html/hi.html) | [hi.md](models/seedance-2-6/md/hi.md) |
+| **Seedance 2.6** | Thirty seconds, one camera | [Markdown](models/seedance-2-6/md/en.md) · [HTML](models/seedance-2-6/html/en.html) · [more languages](models/seedance-2-6/README.md) |
+| **PixVerse V7** | Up to 60 seconds in one take. | [Markdown](models/pixverse-7/md/en.md) · [HTML](models/pixverse-7/html/en.html) |
+| **Kling 4.0** | One movement, start to finish. | [Markdown](models/kling-4-0/md/en.md) · [HTML](models/kling-4-0/html/en.html) |
+| **Seedance 2.5** | A shot that holds. | [Markdown](models/seedance-2-5/md/en.md) · [HTML](models/seedance-2-5/html/en.html) |
+| **Veo 3.1** | Eight seconds, one small event. | [Markdown](models/veo-3-1/md/en.md) · [HTML](models/veo-3-1/html/en.html) |
+| **MAGI-2** | Thirty seconds, and nobody says cut. | [Markdown](models/magi-2/md/en.md) · [HTML](models/magi-2/html/en.html) |
+| **Kling 4.5 Preview** | One flash, and it is a comic. | [Markdown](models/kling-4-5-preview/md/en.md) · [HTML](models/kling-4-5-preview/html/en.html) |
+| **Muse Video 2** | Make it once. Take it anywhere. | [Markdown](models/muse-video-2/md/en.md) · [HTML](models/muse-video-2/html/en.html) |
+| **Gemini Omni 1.2 Flash** | Keep flying. | [Markdown](models/gemini-omni-1-2-flash/md/en.md) · [HTML](models/gemini-omni-1-2-flash/html/en.html) |
+| **Vidu Q4** | Draw one frame. The train leaves. | [Markdown](models/vidu-q4/md/en.md) · [HTML](models/vidu-q4/html/en.html) |
+| **Wan 3.0** | Walk alongside. | [Markdown](models/wan-3-0/md/en.md) · [HTML](models/wan-3-0/html/en.html) |
+| **MiniMax H3** | Three ways to call the chef. | [Markdown](models/minimax-h3/md/en.md) · [HTML](models/minimax-h3/html/en.html) |
+| **HappyWan** | One line in. A scene out. | [Markdown](models/happywan/md/en.md) · [HTML](models/happywan/html/en.html) |
+| **Vivix W1.2** | Come closer. | [Markdown](models/vivix-w1-2/md/en.md) · [HTML](models/vivix-w1-2/html/en.html) |
+| **Seedance 2.0** | Next shot. Same two. | [Markdown](models/seedance-2-0/md/en.md) · [HTML](models/seedance-2-0/html/en.html) |
+| **Kling 3.0** | Places, please. | [Markdown](models/kling-3-0/md/en.md) · [HTML](models/kling-3-0/html/en.html) |
+| **Grok Imagine Video 1.5** | Rough it out. Then strike. | [Markdown](models/grok-video-1-5/md/en.md) · [HTML](models/grok-video-1-5/html/en.html) |
+| **Vidu Q3 Turbo** | One small thing, one wide street. | [Markdown](models/vidu-q3-turbo/md/en.md) · [HTML](models/vidu-q3-turbo/html/en.html) |
+| **PixVerse 6** | A storm in a teacup. | [Markdown](models/pixverse-6/md/en.md) · [HTML](models/pixverse-6/html/en.html) |
+| **Hailuo 2.3** | Draw the hill. Then ride it. | [Markdown](models/hailuo-2-3/md/en.md) · [HTML](models/hailuo-2-3/html/en.html) |
+| **Kling 2.6** | Three machines, still running. | [Markdown](models/kling-2-6/md/en.md) · [HTML](models/kling-2-6/html/en.html) |
+| **Wan 2.7** | Something is about to fall. | [Markdown](models/wan-2-7/md/en.md) · [HTML](models/wan-2-7/html/en.html) |
+| **HappyHorse 1.1** | Paper, silk, wind. | [Markdown](models/happyhorse-1-1/md/en.md) · [HTML](models/happyhorse-1-1/html/en.html) |
+| **LTX 2.5** | Walk in slowly. | [Markdown](models/ltx-2-5/md/en.md) · [HTML](models/ltx-2-5/html/en.html) |
+| **Runway Gen-4.5** | Wind it up. Let it go. | [Markdown](models/runway-gen-4-5/md/en.md) · [HTML](models/runway-gen-4-5/html/en.html) |
 
-More models follow, one at a time.
+### Images
+
+| Model | In a line | Read |
+| --- | --- | --- |
+| **Seedream 5.5** | Change one thing. Keep the street. | [Markdown](models/seedream-5-5/md/en.md) · [HTML](models/seedream-5-5/html/en.html) |
+| **GPT Image 2.6** | One line. It loops. | [Markdown](models/gpt-image-2-6/md/en.md) · [HTML](models/gpt-image-2-6/html/en.html) |
+| **Nano Banana 3** | One cast. Three places. | [Markdown](models/nano-banana-3/md/en.md) · [HTML](models/nano-banana-3/html/en.html) |
+| **Midjourney V8.2** | One line in. Four pictures out. | [Markdown](models/midjourney-v8-2/md/en.md) · [HTML](models/midjourney-v8-2/html/en.html) |
+| **Muse Image 2** | The sign over the door says it. | [Markdown](models/muse-image-2/md/en.md) · [HTML](models/muse-image-2/html/en.html) |
+| **Ideogram 4.6** | Start with the word. | [Markdown](models/ideogram-4-6/md/en.md) · [HTML](models/ideogram-4-6/html/en.html) |
+| **Kling Image 4.0** | It looks like someone was there. | [Markdown](models/kling-image-4-0/md/en.md) · [HTML](models/kling-image-4-0/html/en.html) |
+| **MiniMax H3 Image** | Made to be framed. | [Markdown](models/minimax-h3-image/md/en.md) · [HTML](models/minimax-h3-image/html/en.html) |
+| **Seedream 5** | One bear. A whole dinner. | [Markdown](models/seedream-5/md/en.md) · [HTML](models/seedream-5/html/en.html) |
+| **Nano Banana Pro** | You can almost feel the glaze. | [Markdown](models/nano-banana-pro/md/en.md) · [HTML](models/nano-banana-pro/html/en.html) |
+| **GPT Image 2.5** | Say the whole sentence. | [Markdown](models/gpt-image-2-5/md/en.md) · [HTML](models/gpt-image-2-5/html/en.html) |
+| **Qwen Image 3** | Two characters. The rest is air. | [Markdown](models/qwen-image-3/md/en.md) · [HTML](models/qwen-image-3/html/en.html) |
+| **Z-Image Turbo** | One stone. One ray of sun. | [Markdown](models/z-image-turbo/md/en.md) · [HTML](models/z-image-turbo/html/en.html) |
+| **Grok Imagine 2.0** | A library you can only visit here. | [Markdown](models/grok-imagine-2-0/md/en.md) · [HTML](models/grok-imagine-2-0/html/en.html) |
+| **Recraft 4.1** | Three inks and a whale. | [Markdown](models/recraft-4-1/md/en.md) · [HTML](models/recraft-4-1/html/en.html) |
+
+### Voice and music
+
+| Model | In a line | Read |
+| --- | --- | --- |
+| **Eleven v4** | The brackets are for the actor. | [Markdown](models/elevenlabs-v4/md/en.md) · [HTML](models/elevenlabs-v4/html/en.html) |
+| **Fish S2.1 Pro** | It breathes where you put the comma. | [Markdown](models/fish-s2-1-pro/md/en.md) · [HTML](models/fish-s2-1-pro/html/en.html) |
+| **MiniMax Speech 2.8** | One narrator, start to finish. | [Markdown](models/minimax-speech-2-8/md/en.md) · [HTML](models/minimax-speech-2-8/html/en.html) |
+| **Gemini 3.8 Flash TTS** | Same script. Pick who says it. | [Markdown](models/gemini-3-8-flash-tts/md/en.md) · [HTML](models/gemini-3-8-flash-tts/html/en.html) |
+| **Seed Audio 1.5** | Write a scene. Hear the whole room. | [Markdown](models/seed-audio-1-5/md/en.md) · [HTML](models/seed-audio-1-5/html/en.html) |
+| **Lyria 3** | Describe the place. Get its music. | [Markdown](models/lyria-3/md/en.md) · [HTML](models/lyria-3/html/en.html) |
+| **Eleven Music 2.5** | Thirty seconds, on the clock. | [Markdown](models/eleven-music-2-5/md/en.md) · [HTML](models/eleven-music-2-5/html/en.html) |
 
 ## Use a page
 
-- **HTML**: download or clone this repository and open a file in your browser, for example `models/seedance-2-6/html/en.html`. There is nothing to install or build. Styles and script are inside the file, the pictures are in `media/`, and the clips stream from cuddler.ai.
+- **HTML**: download or clone this repository and open a file in your browser, for example `models/seedance-2-6/html/en.html`. There is nothing to install or build. Styles and script are inside the file, and the clips stream from cuddler.ai.
 - **Markdown**: the same content as plain text. Read it here, paste it into your own docs, or give it to an AI assistant.
 
 ## How a page is built
 
-1. **Open with one clip that proves the main claim.** Its timeline names what happens at each second.
-2. **One chapter, one claim.** The clip that shows it sits next to it, and the words follow the picture.
-3. **Show the whole prompt**, taken apart, with a button that copies it.
+1. **Open with one piece that proves the main claim**: a clip, a picture or a recording.
+2. **One chapter, one claim.** What shows it sits next to it. In the HTML the words follow the clip, and a press on a phrase frames the part of the picture it asked for.
+3. **Quote prompts word for word.** Where a prompt was not kept, the page describes the clip instead.
 4. **Give the limits and prices in a table**, with the day they were checked.
 5. **Say when another model fits better.**
-6. **Leave out what the clips can't show**: rankings, speed claims, "the best".
+6. **Say what the model got wrong or added on its own.**
+7. **Leave out what the clips can't show**: rankings, speed claims, "the best".
 
 ## Corrections
 

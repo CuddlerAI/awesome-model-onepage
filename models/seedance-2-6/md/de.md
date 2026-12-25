@@ -96,7 +96,7 @@ Ein Clip nimmt bis zu 30 Bilder, 10 Videos und 10 Sounds auf. Dieser hier nutzt 
 | **1080p** (1920 × 1080) | Ultra bis 30 s | 405 | etwa $0.933 |
 | **4K** (3840 × 2160) | Nicht in Studio | Nicht in Studio | etwa $1.516 |
 
-Die API-Preise gelten für 16:9 ohne Referenzvideo. Ein Referenzvideo erhöht den Preis in Studio und über die API. Preise vom 24. Dezember 2026. Aktuelle Preise: [Clips, Tarife und Credits](https://cuddler.ai/models/seedance-2-6).
+Die API-Preise gelten für 16:9 ohne Referenzvideo. Ein Referenzvideo erhöht den Preis in Studio und über die API. Preise vom 25. Dezember 2026. Aktuelle Preise: [Clips, Tarife und Credits](https://cuddler.ai/models/seedance-2-6).
 
 ## Prompt · Vier Teile, immer in dieser Reihenfolge
 

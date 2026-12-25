@@ -96,7 +96,7 @@ La 720p et la 1080p sont dans Studio, via Cuddler MCP et via l'API Cuddler. La 4
 | **1080p** (1920 × 1080) | Ultra jusqu'à 30 s | 405 | environ $0.933 |
 | **4K** (3840 × 2160) | Pas dans Studio | Pas dans Studio | environ $1.516 |
 
-Les prix de l'API valent pour du 16:9 sans vidéo de référence. Une vidéo de référence augmente le prix dans Studio et via l'API. Prix au 24 décembre 2026. Prix actuels : [Clips, formules et crédits](https://cuddler.ai/models/seedance-2-6).
+Les prix de l'API valent pour du 16:9 sans vidéo de référence. Une vidéo de référence augmente le prix dans Studio et via l'API. Prix au 25 décembre 2026. Prix actuels : [Clips, formules et crédits](https://cuddler.ai/models/seedance-2-6).
 
 ## Prompt · Quatre parties, toujours dans cet ordre
 

@@ -1,6 +1,6 @@
 # Awesome Model One Page
 
-一个 AI 模型一页：用真实片子展示它能做什么，附完整 prompt、使用上限和价格。每一页都有 HTML 和 Markdown 两个版本。
+一个 AI 模型一页：用真实的片子、图片和录音展示它能做什么，附完整 prompt、使用上限和价格。每一页都有 HTML 和 Markdown 两个版本。
 
 [English](README.md)
 
@@ -8,40 +8,84 @@
 
 ## 已有的页面
 
-### Seedance 2.6
+每一页都有中文和英文，Seedance 2.6 有十二种语言。
 
-字节跳动的视频模型。一条 30 秒带声音的长镜头、三句按顺序执行的镜头调度、两句台词、十二张参考图和一条完整的 prompt。
+### 视频
 
-| | HTML | Markdown |
+| 模型 | 一句话 | 打开 |
 | --- | --- | --- |
-| English | [en.html](models/seedance-2-6/html/en.html) | [en.md](models/seedance-2-6/md/en.md) |
-| 简体中文 | [zh.html](models/seedance-2-6/html/zh.html) | [zh.md](models/seedance-2-6/md/zh.md) |
-| 繁體中文 | [zh-Hant.html](models/seedance-2-6/html/zh-Hant.html) | [zh-Hant.md](models/seedance-2-6/md/zh-Hant.md) |
-| 日本語 | [ja.html](models/seedance-2-6/html/ja.html) | [ja.md](models/seedance-2-6/md/ja.md) |
-| 한국어 | [ko.html](models/seedance-2-6/html/ko.html) | [ko.md](models/seedance-2-6/md/ko.md) |
-| Español | [es.html](models/seedance-2-6/html/es.html) | [es.md](models/seedance-2-6/md/es.md) |
-| Français | [fr.html](models/seedance-2-6/html/fr.html) | [fr.md](models/seedance-2-6/md/fr.md) |
-| Deutsch | [de.html](models/seedance-2-6/html/de.html) | [de.md](models/seedance-2-6/md/de.md) |
-| Português | [pt.html](models/seedance-2-6/html/pt.html) | [pt.md](models/seedance-2-6/md/pt.md) |
-| العربية | [ar.html](models/seedance-2-6/html/ar.html) | [ar.md](models/seedance-2-6/md/ar.md) |
-| Русский | [ru.html](models/seedance-2-6/html/ru.html) | [ru.md](models/seedance-2-6/md/ru.md) |
-| हिन्दी | [hi.html](models/seedance-2-6/html/hi.html) | [hi.md](models/seedance-2-6/md/hi.md) |
+| **Seedance 2.6** | 三十秒，一镜到底 | [Markdown](models/seedance-2-6/md/zh.md) · [HTML](models/seedance-2-6/html/zh.html) · [更多语言](models/seedance-2-6/README.md) |
+| **PixVerse V7** | 一镜最长 60 秒。 | [Markdown](models/pixverse-7/md/zh.md) · [HTML](models/pixverse-7/html/zh.html) |
+| **Kling 4.0** | 一个动作，从头到尾。 | [Markdown](models/kling-4-0/md/zh.md) · [HTML](models/kling-4-0/html/zh.html) |
+| **Seedance 2.5** | 一个镜头，撑得住。 | [Markdown](models/seedance-2-5/md/zh.md) · [HTML](models/seedance-2-5/html/zh.html) |
+| **Veo 3.1** | 八秒，讲清一件小事。 | [Markdown](models/veo-3-1/md/zh.md) · [HTML](models/veo-3-1/html/zh.html) |
+| **MAGI-2** | 三十秒，没人喊停。 | [Markdown](models/magi-2/md/zh.md) · [HTML](models/magi-2/html/zh.html) |
+| **Kling 4.5 Preview** | 白光一闪，变成漫画。 | [Markdown](models/kling-4-5-preview/md/zh.md) · [HTML](models/kling-4-5-preview/html/zh.html) |
+| **Muse Video 2** | 做一次，带去任何地方。 | [Markdown](models/muse-video-2/md/zh.md) · [HTML](models/muse-video-2/html/zh.html) |
+| **Gemini Omni 1.2 Flash** | 一直飞，别停。 | [Markdown](models/gemini-omni-1-2-flash/md/zh.md) · [HTML](models/gemini-omni-1-2-flash/html/zh.html) |
+| **Vidu Q4** | 画一帧，车就开了。 | [Markdown](models/vidu-q4/md/zh.md) · [HTML](models/vidu-q4/html/zh.html) |
+| **Wan 3.0** | 并排走一程。 | [Markdown](models/wan-3-0/md/zh.md) · [HTML](models/wan-3-0/html/zh.html) |
+| **MiniMax H3** | 叫小厨师，有三种叫法。 | [Markdown](models/minimax-h3/md/zh.md) · [HTML](models/minimax-h3/html/zh.html) |
+| **HappyWan** | 写一句，还你一场戏。 | [Markdown](models/happywan/md/zh.md) · [HTML](models/happywan/html/zh.html) |
+| **Vivix W1.2** | 再近一点。 | [Markdown](models/vivix-w1-2/md/zh.md) · [HTML](models/vivix-w1-2/html/zh.html) |
+| **Seedance 2.0** | 换了镜头，还是他俩。 | [Markdown](models/seedance-2-0/md/zh.md) · [HTML](models/seedance-2-0/html/zh.html) |
+| **Kling 3.0** | 各就各位。 | [Markdown](models/kling-3-0/md/zh.md) · [HTML](models/kling-3-0/html/zh.html) |
+| **Grok Imagine Video 1.5** | 先打样，再落锤。 | [Markdown](models/grok-video-1-5/md/zh.md) · [HTML](models/grok-video-1-5/html/zh.html) |
+| **Vidu Q3 Turbo** | 一条大街，一只小船。 | [Markdown](models/vidu-q3-turbo/md/zh.md) · [HTML](models/vidu-q3-turbo/html/zh.html) |
+| **PixVerse 6** | 茶杯里的风暴。 | [Markdown](models/pixverse-6/md/zh.md) · [HTML](models/pixverse-6/html/zh.html) |
+| **Hailuo 2.3** | 先画好坡，再骑过去。 | [Markdown](models/hailuo-2-3/md/zh.md) · [HTML](models/hailuo-2-3/html/zh.html) |
+| **Kling 2.6** | 三台机器，都还在转。 | [Markdown](models/kling-2-6/md/zh.md) · [HTML](models/kling-2-6/html/zh.html) |
+| **Wan 2.7** | 有东西要落下来了。 | [Markdown](models/wan-2-7/md/zh.md) · [HTML](models/wan-2-7/html/zh.html) |
+| **HappyHorse 1.1** | 纸，绸，风。 | [Markdown](models/happyhorse-1-1/md/zh.md) · [HTML](models/happyhorse-1-1/html/zh.html) |
+| **LTX 2.5** | 慢慢走进去。 | [Markdown](models/ltx-2-5/md/zh.md) · [HTML](models/ltx-2-5/html/zh.html) |
+| **Runway Gen-4.5** | 上好发条，放手。 | [Markdown](models/runway-gen-4-5/md/zh.md) · [HTML](models/runway-gen-4-5/html/zh.html) |
 
-其它模型会一个一个加进来。
+### 图片
+
+| 模型 | 一句话 | 打开 |
+| --- | --- | --- |
+| **Seedream 5.5** | 只改一处，整条街不动。 | [Markdown](models/seedream-5-5/md/zh.md) · [HTML](models/seedream-5-5/html/zh.html) |
+| **GPT Image 2.6** | 写一句话，它就循环起来。 | [Markdown](models/gpt-image-2-6/md/zh.md) · [HTML](models/gpt-image-2-6/html/zh.html) |
+| **Nano Banana 3** | 同一班人马，三个地方。 | [Markdown](models/nano-banana-3/md/zh.md) · [HTML](models/nano-banana-3/html/zh.html) |
+| **Midjourney V8.2** | 写一行，出四张。 | [Markdown](models/midjourney-v8-2/md/zh.md) · [HTML](models/midjourney-v8-2/html/zh.html) |
+| **Muse Image 2** | 门头上写着呢。 | [Markdown](models/muse-image-2/md/zh.md) · [HTML](models/muse-image-2/html/zh.html) |
+| **Ideogram 4.6** | 从那个词开始。 | [Markdown](models/ideogram-4-6/md/zh.md) · [HTML](models/ideogram-4-6/html/zh.html) |
+| **Kling Image 4.0** | 像是有人真的在场。 | [Markdown](models/kling-image-4-0/md/zh.md) · [HTML](models/kling-image-4-0/html/zh.html) |
+| **MiniMax H3 Image** | 就是用来装框的。 | [Markdown](models/minimax-h3-image/md/zh.md) · [HTML](models/minimax-h3-image/html/zh.html) |
+| **Seedream 5** | 一只熊，一整顿饭。 | [Markdown](models/seedream-5/md/zh.md) · [HTML](models/seedream-5/html/zh.html) |
+| **Nano Banana Pro** | 釉面，像是摸得到。 | [Markdown](models/nano-banana-pro/md/zh.md) · [HTML](models/nano-banana-pro/html/zh.html) |
+| **GPT Image 2.5** | 把整句话说完。 | [Markdown](models/gpt-image-2-5/md/zh.md) · [HTML](models/gpt-image-2-5/html/zh.html) |
+| **Qwen Image 3** | 两个字，其余留白。 | [Markdown](models/qwen-image-3/md/zh.md) · [HTML](models/qwen-image-3/html/zh.html) |
+| **Z-Image Turbo** | 一颗石头，一束阳光。 | [Markdown](models/z-image-turbo/md/zh.md) · [HTML](models/z-image-turbo/html/zh.html) |
+| **Grok Imagine 2.0** | 只在这里开放的图书馆。 | [Markdown](models/grok-imagine-2-0/md/zh.md) · [HTML](models/grok-imagine-2-0/html/zh.html) |
+| **Recraft 4.1** | 三种墨，一头鲸。 | [Markdown](models/recraft-4-1/md/zh.md) · [HTML](models/recraft-4-1/html/zh.html) |
+
+### 语音和音乐
+
+| 模型 | 一句话 | 打开 |
+| --- | --- | --- |
+| **Eleven v4** | 括号里的，是说给演员听的。 | [Markdown](models/elevenlabs-v4/md/zh.md) · [HTML](models/elevenlabs-v4/html/zh.html) |
+| **Fish S2.1 Pro** | 逗号在哪，气就换在哪。 | [Markdown](models/fish-s2-1-pro/md/zh.md) · [HTML](models/fish-s2-1-pro/html/zh.html) |
+| **MiniMax Speech 2.8** | 一位旁白，从头讲到尾。 | [Markdown](models/minimax-speech-2-8/md/zh.md) · [HTML](models/minimax-speech-2-8/html/zh.html) |
+| **Gemini 3.8 Flash TTS** | 稿子不变，换个人说。 | [Markdown](models/gemini-3-8-flash-tts/md/zh.md) · [HTML](models/gemini-3-8-flash-tts/html/zh.html) |
+| **Seed Audio 1.5** | 写一场戏，听见整个房间。 | [Markdown](models/seed-audio-1-5/md/zh.md) · [HTML](models/seed-audio-1-5/html/zh.html) |
+| **Lyria 3** | 写一个地方，听它的音乐。 | [Markdown](models/lyria-3/md/zh.md) · [HTML](models/lyria-3/html/zh.html) |
+| **Eleven Music 2.5** | 三十秒，准点。 | [Markdown](models/eleven-music-2-5/md/zh.md) · [HTML](models/eleven-music-2-5/html/zh.html) |
 
 ## 怎么用
 
-- **HTML**：下载或克隆这个仓库，用浏览器打开文件，比如 `models/seedance-2-6/html/zh.html`。不用安装，也不用构建。样式和脚本都在文件里，图片在 `media/`，片子从 cuddler.ai 播放。
+- **HTML**：下载或克隆这个仓库，用浏览器打开文件，比如 `models/seedance-2-6/html/zh.html`。不用安装，也不用构建。样式和脚本都在文件里，片子从 cuddler.ai 播放。
 - **Markdown**：同样的内容，纯文本。可以直接在这里读，贴进自己的文档，或者交给 AI 助手。
 
 ## 一页是怎么搭起来的
 
-1. **开头放一条能证明主要说法的片子**，时间轴写明每一秒发生了什么。
-2. **一章只讲一件事**，证明它的片子就在旁边，文字跟着画面走。
-3. **给出完整的 prompt**，拆开讲，一键复制。
+1. **开头放一件能证明主要说法的作品**：一条片子、一张图或一段录音。
+2. **一章只讲一件事**，证明它的作品就在旁边。HTML 里文字跟着片子走，点一句 prompt，就框出它在画面里的位置。
+3. **prompt 一字不改地引用。** 没有存下来的，只描述片子，不编 prompt。
 4. **上限和价格放进表格**，写明哪天核对的。
 5. **说清什么时候该用别的模型。**
-6. **片子证明不了的不写**：排名、速度、「最好」。
+6. **模型做错的、自己多加的，也写出来。**
+7. **证明不了的不写**：排名、速度、「最好」。
 
 ## 纠错
 
