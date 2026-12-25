@@ -57,7 +57,7 @@
 | **GPT Image 2.5** | 把整句话说完。 | [Markdown](models/gpt-image-2-5/md/zh.md) · [HTML](models/gpt-image-2-5/html/zh.html) |
 | **Qwen Image 3** | 两个字，其余留白。 | [Markdown](models/qwen-image-3/md/zh.md) · [HTML](models/qwen-image-3/html/zh.html) |
 | **Z-Image Turbo** | 一颗石头，一束阳光。 | [Markdown](models/z-image-turbo/md/zh.md) · [HTML](models/z-image-turbo/html/zh.html) |
-| **Grok Imagine 2.0** | 只在这里开放的图书馆。 | [Markdown](models/grok-imagine-2-0/md/zh.md) · [HTML](models/grok-imagine-2-0/html/zh.html) |
+| **Grok Imagine 2.0** | 这座图书馆，只在这里开。 | [Markdown](models/grok-imagine-2-0/md/zh.md) · [HTML](models/grok-imagine-2-0/html/zh.html) |
 | **Recraft 4.1** | 三种墨，一头鲸。 | [Markdown](models/recraft-4-1/md/zh.md) · [HTML](models/recraft-4-1/html/zh.html) |
 
 ### 语音和音乐

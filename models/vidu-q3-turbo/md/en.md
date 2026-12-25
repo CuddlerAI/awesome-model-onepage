@@ -6,7 +6,7 @@
 
 **One small thing, one wide street.**
 
-Vidu Q3 Turbo turns one line into 3 to 15 seconds with sound. It also starts from a picture, moves between two, or follows up to seven references.
+Vidu Q3 Turbo turns one line into 3 to 16 seconds with sound. It also starts from a picture, moves between two, or follows up to seven references.
 
 [Open in Studio](https://cuddler.ai/studio?agent=idea&model=vidu-q3-turbo) · [Use it on the API](https://platform.cuddler.ai/docs/videos) · [Model page](https://cuddler.ai/models/vidu-q3-turbo)
 

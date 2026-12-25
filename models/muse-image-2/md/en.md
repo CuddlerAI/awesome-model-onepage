@@ -50,7 +50,7 @@ Reference pictures are included, and Studio shows the exact figure before you ge
 
 | Size | Plans | Studio, one picture | API, per picture |
 | --- | --- | --- | --- |
-| 1K | Pro, Ultra | 3 credits | $0.015 |
+| 1K | Every plan | 3 credits | $0.015 |
 | 2K | Pro, Ultra | 3 credits | $0.015 |
 
 Studio prices are in credits. API prices are standard prices in US dollars.

@@ -6,7 +6,7 @@
 
 **一条大街，一只小船。**
 
-Vidu Q3 Turbo 用一句话做 3 到 15 秒带声音的片子。也可以从一张图开始，在两张图之间过渡，或者参考最多七张图。
+Vidu Q3 Turbo 用一句话做 3 到 16 秒带声音的片子。也可以从一张图开始，在两张图之间过渡，或者参考最多七张图。
 
 [在 Studio 打开](https://cuddler.ai/studio?agent=idea&model=vidu-q3-turbo) · [用 API 调用](https://platform.cuddler.ai/docs/videos) · [模型页](https://cuddler.ai/models/vidu-q3-turbo)
 

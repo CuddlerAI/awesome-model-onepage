@@ -6,7 +6,7 @@
 
 **像是有人真的在场。**
 
-Kling Image 4.0 出的图像是手机或胶片拍的，2K 或 4K。想再往前一步，就让它动起来。
+Kling Image 4.0 做的图，看着就像手机或胶片拍的，有 2K 和 4K。想再往前一步，就让它动起来。
 
 [在 Studio 打开](https://cuddler.ai/studio?tab=image&imageModel=kling-image-4.0) · [用 API 调用](https://platform.cuddler.ai/docs/images) · [模型页](https://cuddler.ai/models/kling-image-4)
 
