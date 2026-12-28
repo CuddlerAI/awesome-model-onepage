@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -57,7 +57,7 @@ A Chinese character is three bytes, so 1,000 bytes is about 330 characters. Stud
 
 Studio prices are in credits. API prices are standard prices in US dollars. The Studio figure is for 500 Chinese characters.
 
-Prices as of December 25, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
+Prices as of December 28, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
 
 ## Use it when the story is in Chinese
 

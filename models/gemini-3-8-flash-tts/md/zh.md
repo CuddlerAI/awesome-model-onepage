@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -64,7 +64,7 @@ The lighthouse keeper opened the brass door just before dawn. Across the quiet h
 
 Studio 按积分计价；API 是美元标准价。 API 对输入的文字也会收一点费用。
 
-价格核对于 2026年12月25日，最新价格见「[cuddler.ai/models](https://cuddler.ai/models)」。
+价格核对于 2026年12月28日，最新价格见「[cuddler.ai/models](https://cuddler.ai/models)」。
 
 ## 稿子要给很多国家的人听，用它
 

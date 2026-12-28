@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -57,15 +57,15 @@ GPT Image 2 还在 Studio 和 API 里，喜欢它的画风就接着用。这里
 
 |  | 尺寸 | 套餐 | Studio，一张图 | API，每张 |
 | --- | --- | --- | --- | --- |
-| **GPT Image 2.5** | Balanced | 所有套餐 | 4 积分 | $0.0198 |
-| **GPT Image 2.5 Flare** | Fast | 所有套餐 | 3 积分 | $0.0088 |
-| **GPT Image 2.5 Flare** | Balanced | 所有套餐 | 5 积分 | $0.0198 |
-| **GPT Image 2.5 Flare** | Best | Pro、Ultra | 13 积分 | $0.079 |
-| **GPT Image 2** | Balanced | Pro、Ultra | 13 积分 | $0.0472 |
+| **GPT Image 2.5** | 均衡 | 所有套餐 | 4 积分 | $0.0198 |
+| **GPT Image 2.5 Flare** | 快速 | 所有套餐 | 3 积分 | $0.0088 |
+| **GPT Image 2.5 Flare** | 均衡 | 所有套餐 | 5 积分 | $0.0198 |
+| **GPT Image 2.5 Flare** | 最佳 | Pro、Ultra | 13 积分 | $0.079 |
+| **GPT Image 2** | 均衡 | Pro、Ultra | 13 积分 | $0.0472 |
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/gpt-image-2-5)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/gpt-image-2-5)」。
 
 ## 要求很长、画面是方的，就用它
 

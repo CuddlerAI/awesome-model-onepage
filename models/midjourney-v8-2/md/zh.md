@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -86,7 +86,7 @@ A white lighthouse on a black basalt cliff at blue hour, long exposure waves tur
 
 Studio 按积分计价；API 是美元标准价。 这里的价格是一次的价格，一次出四张。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/midjourney-v8-2)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/midjourney-v8-2)」。
 
 ## 还在找感觉的时候，就用它
 

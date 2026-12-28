@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -183,15 +183,15 @@ Golden honey pouring and swirling in a thick ribbon.
 
 | 尺寸 | 套餐 | Studio，一张图 | API，每张 |
 | --- | --- | --- | --- |
-| Fast | 所有套餐 | 8 积分 | $0.0284 |
-| Balanced | Pro、Ultra | 12 积分 | $0.05 |
-| Best | Pro、Ultra | 14 积分 | $0.0606 |
+| 快速 | 所有套餐 | 8 积分 | $0.0284 |
+| 均衡 | Pro、Ultra | 12 积分 | $0.05 |
+| 最佳 | Pro、Ultra | 14 积分 | $0.0606 |
 | GIF | Pro、Ultra | 10 积分 | $0.0404 |
 | SVG | Pro、Ultra | 10 积分 | $0.045 |
 
 Studio 按积分计价；API 是美元标准价。 Sunburst 和 Flare 在 Studio 里价格一样。API 一列是 Sunburst 的价格。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/gpt-image-2-6)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/gpt-image-2-6)」。
 
 ## 在意文件格式的时候，就用它
 

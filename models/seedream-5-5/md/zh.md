@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -164,7 +164,7 @@ Use image 1 as the picture to edit. Change only the sofa fabric to dark green ve
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/seedream-5-5)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/seedream-5-5)」。
 
 ## 图已经差不多对了，就用它
 

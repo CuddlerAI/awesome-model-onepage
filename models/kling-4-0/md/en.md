@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -71,7 +71,7 @@ A toss takes 4 seconds. A walk through a market can take 30. Kling 4.0 goes to 3
 
 Studio price of one Kling 4.0 clip, sound included. Pro makes clips up to 15 seconds; longer ones are on Ultra.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-4-0).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-4-0).
 
 ## Flash for a quieter, cheaper shot.
 
@@ -93,7 +93,7 @@ One paper boat, one low camera, neon broken up by the ripples. Flash takes the s
 
 Studio prices are in credits. API prices are standard prices in US dollars.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-4-0).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-4-0).
 
 ## When to pick another one.
 

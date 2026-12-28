@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -84,7 +84,7 @@ Studio 按积分计价；API 是美元标准价。
 
 六种都是 1080p。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/magi-2)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/magi-2)」。
 
 ## 像写通告单一样写。
 

@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -66,17 +66,17 @@ Cuddler 用 Ideogram 4.6 做的，只写了一句话。
 
 |  | 尺寸 | 套餐 | Studio，一张图 | API，每张 |
 | --- | --- | --- | --- | --- |
-| **Ideogram 4.6** | Turbo, 2K | Plus、Pro、Ultra | 2 积分 | $0.012 |
-| **Ideogram 4.6** | Fast, 2K | Plus、Pro、Ultra | 7 积分 | $0.045 |
-| **Ideogram 4.6** | Balanced, 2K | Pro、Ultra | 14 积分 | $0.09 |
-| **Ideogram 4.6** | Best, 2K | Ultra | 23 积分 | $0.15 |
-| **Ideogram 4.6** | Balanced, 4K | Ultra | 27 积分 | $0.18 |
-| **Ideogram 4.5** | Balanced, 2K | 只在 API | – | $0.072 |
+| **Ideogram 4.6** | 极速，2K | Plus、Pro、Ultra | 2 积分 | $0.012 |
+| **Ideogram 4.6** | 快速，2K | Plus、Pro、Ultra | 7 积分 | $0.045 |
+| **Ideogram 4.6** | 均衡，2K | Pro、Ultra | 14 积分 | $0.09 |
+| **Ideogram 4.6** | 最佳，2K | Ultra | 23 积分 | $0.15 |
+| **Ideogram 4.6** | 均衡，4K | Ultra | 27 积分 | $0.18 |
+| **Ideogram 4.5** | 均衡，2K | 只在 API | – | $0.072 |
 | **Ideogram 4** | 2K | Pro、Ultra | 14 积分 | $0.072 |
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/ideogram-4-6)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/ideogram-4-6)」。
 
 ## 字就是主角的时候，用它
 

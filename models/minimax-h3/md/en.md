@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -106,7 +106,7 @@ H3 Highspeed at 768p
 
 Studio prices are in credits. API prices are standard prices in US dollars. The API calls its size 768p.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/minimax-h3).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/minimax-h3).
 
 ## Tell it what to copy, and what to ignore.
 

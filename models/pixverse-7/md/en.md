@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -45,7 +45,7 @@ Every whole second from 3 to 60 is on offer, and the price follows the length.
 
 Standard Studio prices for one clip, sound included. Pro and Ultra both go up to 60 seconds.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/pixverse-7).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/pixverse-7).
 
 ## Four dancers keep step while the camera backs away.
 
@@ -72,7 +72,7 @@ The three Studio sizes share the same lengths, so a draft and its final can be t
 
 Studio prices are in credits. API prices are standard prices in US dollars. Turning the sound off does not change the price.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/pixverse-7).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/pixverse-7).
 
 ## Four things in five lines.
 

@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -56,7 +56,7 @@ Ten seconds is for 720p. At 1080p a clip is six seconds. MiniMax calls the small
 
 Studio prices are in credits. API prices are standard prices in US dollars.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/hailuo-2-3).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/hailuo-2-3).
 
 ## One rider, one direction.
 

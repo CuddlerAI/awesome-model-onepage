@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -97,7 +97,7 @@ Flash makes the same lengths at 480p and 720p. Watch the lamps: they come on beh
 
 Studio prices are in credits. API prices are standard prices in US dollars.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/seedance-2-5).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/seedance-2-5).
 
 ## Say what stays, not only what moves.
 

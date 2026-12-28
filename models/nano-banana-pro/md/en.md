@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -81,7 +81,7 @@ Draft on a lighter one, finish on Pro. Studio shows the exact figure before you 
 
 Studio prices are in credits. API prices are standard prices in US dollars. On the API, Pro and 2 stop at 2K.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/nano-banana-pro).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/nano-banana-pro).
 
 ## Use Pro when someone will look closely
 

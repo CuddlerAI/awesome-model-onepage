@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -108,7 +108,7 @@ One clip on Studio’s “Seedance 2.0” (Mini), sound included.
 
 Studio prices are in credits. API prices are standard prices in US dollars.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/seedance-2-0).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/seedance-2-0).
 
 ## Give each second a job.
 

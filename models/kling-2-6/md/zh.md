@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -76,7 +76,7 @@ Kling O1 的数量。另外两个从文字或首尾帧开始。
 
 Studio 按积分计价；API 是美元标准价。 2.6 的 API 价格是带声音的。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/kling-2-6)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/kling-2-6)」。
 
 ## 写明轮子要对。
 

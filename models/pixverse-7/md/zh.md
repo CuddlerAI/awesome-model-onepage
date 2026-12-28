@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -45,7 +45,7 @@ Cuddler 用 PixVerse V7 做的：4 秒，720p，prompt 在下面。网页上�
 
 Studio 一条片子的标准价，含声音。Pro 和 Ultra 都能到 60 秒。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/pixverse-7)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/pixverse-7)」。
 
 ## 镜头往后退，四个人的步子还是齐的。
 
@@ -72,7 +72,7 @@ Studio 的三档尺寸时长范围一样，草稿和成片可以选同样长。A
 
 Studio 按积分计价；API 是美元标准价。 关掉声音，价格不变。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/pixverse-7)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/pixverse-7)」。
 
 ## 短短几句，写了四件事。
 

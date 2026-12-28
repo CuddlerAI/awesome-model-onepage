@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -64,7 +64,7 @@ A greeting and a full page cost the same per take. The API charges for the lengt
 
 Studio prices are in credits. API prices are standard prices in US dollars. The API also charges a little for the text you send.
 
-Prices as of December 25, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
+Prices as of December 28, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
 
 ## Use it when the script travels
 

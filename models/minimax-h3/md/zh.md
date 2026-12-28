@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -106,7 +106,7 @@ H3 Highspeed，768p
 
 Studio 按积分计价；API 是美元标准价。 API 上这一档叫 768p。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/minimax-h3)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/minimax-h3)」。
 
 ## 说清抄什么，不抄什么。
 

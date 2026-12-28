@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -57,7 +57,7 @@ Cuddler 用 Fish S2.1 Pro 做的，就用了这几句话。
 
 Studio 按积分计价；API 是美元标准价。 Studio 的价格按 500 个汉字算。
 
-价格核对于 2026年12月25日，最新价格见「[cuddler.ai/models](https://cuddler.ai/models)」。
+价格核对于 2026年12月28日，最新价格见「[cuddler.ai/models](https://cuddler.ai/models)」。
 
 ## 故事是中文的，用它
 

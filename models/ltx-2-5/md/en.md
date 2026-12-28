@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -69,7 +69,7 @@ One LTX 2.5 clip in Studio, sound included. Pro makes clips up to 14 seconds; lo
 
 Studio prices are in credits. API prices are standard prices in US dollars. Studio runs Fast. The clip at the top of this page was made with Pro.
 
-Prices as of December 25, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
+Prices as of December 28, 2026. Current prices: [cuddler.ai/models](https://cuddler.ai/models).
 
 ## A path, then a prize.
 

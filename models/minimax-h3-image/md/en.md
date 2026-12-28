@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -54,7 +54,7 @@ Studio shows the exact figure before you generate. Reference pictures add to it,
 
 Studio prices are in credits. API prices are standard prices in US dollars. Highspeed is on the API only.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/minimax-h3-image).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/minimax-h3-image).
 
 ## Use it for a print with a few words on it
 

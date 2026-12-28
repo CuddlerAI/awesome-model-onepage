@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -65,7 +65,7 @@ Studio 会数你稿子的字符，生成之前先把价格给你看。
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/elevenlabs-v4)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/elevenlabs-v4)」。
 
 ## 什么时候用别的
 

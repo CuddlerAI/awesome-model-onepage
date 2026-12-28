@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -75,7 +75,7 @@ Kling 4.5 Preview 一次能做一整场戏，最长 45 秒，人物会说你写
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-5-preview)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-5-preview)」。
 
 ## 写清谁说话，也写清什么不要。
 

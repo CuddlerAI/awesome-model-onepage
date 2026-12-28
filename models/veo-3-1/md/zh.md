@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -93,7 +93,7 @@ Cuddler 用 Veo 3.1 做的：6 秒，720p。留意右侧，第 2.6 秒。
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/veo-3-1)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/veo-3-1)」。
 
 ## 写一件事，再写它带来什么。
 

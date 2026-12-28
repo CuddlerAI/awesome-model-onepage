@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -71,7 +71,7 @@ A surfer rides inside a turquoise wave barrel, water curling overhead; slow moti
 
 Studio 里一条 Kling 4.0 的价格，含声音。 Pro 最长 15 秒，再长要 Ultra。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-0)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-0)」。
 
 ## 安静的小镜头，用 Flash 更省。
 
@@ -93,7 +93,7 @@ Studio 里一条 Kling 4.0 的价格，含声音。 Pro 最长 15 秒，再长�
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-0)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/kling-4-0)」。
 
 ## 什么时候换别的。
 

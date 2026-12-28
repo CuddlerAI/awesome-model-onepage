@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -86,7 +86,7 @@ Studio shows the exact figure before you generate, and reference pictures are in
 
 Studio prices are in credits. API prices are standard prices in US dollars. Each price covers one run, and one run makes four pictures.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/midjourney-v8-2).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/midjourney-v8-2).
 
 ## Use it when you are still looking for the look
 

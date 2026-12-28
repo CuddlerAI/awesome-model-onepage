@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -191,7 +191,7 @@ Studio shows the exact figure before you generate.
 
 Studio prices are in credits. API prices are standard prices in US dollars. Studio prices are the same for Sunburst and Flare. The API column is Sunburst.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/gpt-image-2-6).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/gpt-image-2-6).
 
 ## Use it when the file itself matters
 

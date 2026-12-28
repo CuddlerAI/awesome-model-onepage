@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -81,7 +81,7 @@ One Kling 3.0 clip in Studio, sound included. 1080p is on Ultra.
 
 Studio prices are in credits. API prices are standard prices in US dollars. The API calls Omni Kling O3. Its prices here are with sound.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-3-0).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/kling-3-0).
 
 ## Keep it under one page of stage directions.
 

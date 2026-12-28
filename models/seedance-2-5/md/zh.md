@@ -1,4 +1,4 @@
-[English](en.md) · **简体中文**
+[English](en.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/zh.html)
 
@@ -97,7 +97,7 @@ Flash 的时长一样，做 480p 和 720p。看那些灯：她往前跑，身后
 
 Studio 按积分计价；API 是美元标准价。
 
-价格核对于 2026年12月25日，最新价格见「[模型页](https://cuddler.ai/models/seedance-2-5)」。
+价格核对于 2026年12月28日，最新价格见「[模型页](https://cuddler.ai/models/seedance-2-5)」。
 
 ## 写清什么不动，和写什么在动一样要紧。
 

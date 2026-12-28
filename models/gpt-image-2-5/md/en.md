@@ -1,4 +1,4 @@
-**English** · [简体中文](zh.md)
+**English** · [简体中文](zh.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português](pt.md) · [العربية](ar.md) · [Русский](ru.md) · [हिन्दी](hi.md)
 
 [HTML](../html/en.html)
 
@@ -65,7 +65,7 @@ Studio shows the exact figure before you generate.
 
 Studio prices are in credits. API prices are standard prices in US dollars.
 
-Prices as of December 25, 2026. Current prices: [Model page](https://cuddler.ai/models/gpt-image-2-5).
+Prices as of December 28, 2026. Current prices: [Model page](https://cuddler.ai/models/gpt-image-2-5).
 
 ## Use it when the brief is long and the shape is square
 
